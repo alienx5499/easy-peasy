@@ -7,7 +7,7 @@ module.exports = {
       {
         targets:
           NODE_ENV === 'test'
-            ? { node: 18 }
+            ? { node: 24 }
             : 'defaults, not dead',
         modules: false,
         loose: true,

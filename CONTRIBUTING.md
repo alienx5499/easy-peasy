@@ -6,7 +6,7 @@ series [How to Contribute to an Open Source Project on GitHub][egghead]
 ## Project setup
 
 1.  Fork and clone the repo
-2.  Ensure you have Node >= 18 and Yarn installed
+2.  Ensure you have Node >= 24 and Yarn installed
 3.  Run `yarn install` to install the project's dependencies
 4.  Create a branch for your PR with `git checkout -b <category>/<your-branch-name>`, e.g. `fix/some-bug`
 
